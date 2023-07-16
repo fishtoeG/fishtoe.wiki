@@ -1,5 +1,5 @@
-abase
-abdicate
+abase       
+abdicate       
 abhor
 abjure
 abscond
